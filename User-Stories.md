@@ -3,8 +3,6 @@
 ## Users
 > * C: As a new user, I would like to be able to sign up so that I can use the app.
 > * R: As a logged in user, I'd like to be able to see other users and visit their profile page so I can see their information and all posts they've made.
-> * U: As a logged in user, I'd like to be able to edit my information if I desire a new username, profile picture, or bio.
-> * D: As a logged in user, I'd like to be able to delete my account if I no longer wish to use the site.
 
 ## Posts
 As a logged in user...
