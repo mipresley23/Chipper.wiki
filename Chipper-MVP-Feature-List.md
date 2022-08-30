@@ -22,7 +22,7 @@
 ## 4. Profile Page
 * Logged in users have a profile page
 * Profile Page shows user information and all posts of that user
-> * **Bonus** Profile Page includes editable Bio and Location
+> * --**Bonus**-- Profile Page includes editable Bio and Location
 
 ## 5. Likes -- CRD
 * Logged in users can Like any post
